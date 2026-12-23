@@ -84,7 +84,7 @@ public class GithubApiClient {
     private RestClient client(String accessToken) {
         return restClientBuilder
                 .baseUrl(API_BASE)
-                .defaultHeader(HttpHeaders.AUTHORIZATION,"Bearer" + accessToken)
+                .defaultHeader(HttpHeaders.AUTHORIZATION,"Bearer " + accessToken)
                 .defaultHeader(HttpHeaders.ACCEPT, "application/vnd.github+json")
                 .defaultHeader("X-GitHub-Api-Version", "2022-11-28")
                 .defaultHeader(HttpHeaders.USER_AGENT, "RepoLens")
